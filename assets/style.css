@@ -214,3 +214,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .slate .pf-badge{background:var(--pc,#555);border-color:transparent;color:#fff}
 .spot .poster .gen b{font-size:clamp(40px,5vw,64px)}
 .rail{align-items:flex-start}
+
+/* Gold + white theme (no red) */
+:root{--amber:#ffc83d;--amber-2:#e9a400;--thriller:#ffc83d;--romance:#ffe7a3}
+.pf-badge,.slate .pf-badge{background:#fff;color:#111}
+.row[data-p]{--pc:var(--amber)}
+.row .meta .pf{color:var(--amber)}
+.hero h1 .gold{background:linear-gradient(180deg,#fff6d6 0%,#ffd76a 45%,#e9a400 100%);-webkit-background-clip:text;background-clip:text}
+.watch:hover{background:var(--amber)}
+.lcard .slate .hot,.lcard .go .arrow{color:#141005}
