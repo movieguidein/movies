@@ -7,7 +7,7 @@ window.MG_LISTS = [
     keyword: "THRILLER",
     mood: "thriller",
     tagline: "Okkasari start chesthe madhyalo aapalem.",
-    blurb: "Murder mysteries, police investigations and psychological twists. Every one of them streams in Telugu audio.",
+    blurb: "Murder mysteries, police investigations and psychological twists.",
     movies: [
       { t: "Uyir", lang: "Malayalam", g: "Police procedural", p: "JioHotstar", u: "https://www.hotstar.com/in", note: "Search “Uyir” in the app" },
       { t: "Rao Bahadur", lang: "Telugu", g: "Psychological drama", p: "Netflix", u: "https://www.netflix.com/title/82787446" },
@@ -28,7 +28,7 @@ window.MG_LISTS = [
     keyword: "LOVE",
     mood: "romance",
     tagline: "Ee love stories chusthe malli premalo padipotharu.",
-    blurb: "First love, college love and love after marriage. Smiles, tears and goosebumps, all in Telugu audio.",
+    blurb: "First love, college love and love after marriage. Smiles, tears and goosebumps.",
     movies: [
       { t: "With Love", lang: "Tamil", g: "Nostalgic rom-com", p: "Netflix", u: "https://www.netflix.com/title/82629230" },
       { t: "Bethlehem Kudumba Unit", lang: "Malayalam", g: "Family rom-com", p: "JioHotstar", u: "https://www.hotstar.com/in", note: "Search the title in the app" },
@@ -44,3 +44,17 @@ window.MG_LISTS = [
   }
 ];
 window.MG_INSTAGRAM = "https://www.instagram.com/movieguide.in/";
+
+/* Best movies shown at the top of the home page. Poster: put a JPG in assets/posters/ named like the "img" value. Until then a designed poster card is shown. */
+window.MG_BEST = [
+  { t:"Uyir", img:"uyir", lang:"Malayalam", g:"Police procedural", mood:"thriller", p:"JioHotstar", u:"https://www.hotstar.com/in", story:"A body turns up in a village well, and one quiet police officer refuses to let the case be closed until he finds the truth." },
+  { t:"Eko", img:"eko", lang:"Malayalam", g:"Mystery thriller", mood:"thriller", p:"Netflix", u:"https://www.netflix.com/title/82673540", story:"In the misty hills of Kerala, the search for a missing dog breeder pulls his wife and caretaker into danger and buried secrets." },
+  { t:"Pradhama Drishtya Kuttakkar", img:"pradhama-drishtya-kuttakkar", lang:"Malayalam", g:"Police thriller", mood:"thriller", p:"Netflix", u:"https://www.netflix.com/title/83197640", story:"A woman joins the police in place of her late husband, and one accidental death drags her into a cover-up inside the force." },
+  { t:"Kalamkaval", img:"kalamkaval", lang:"Malayalam", g:"Serial-killer thriller", mood:"thriller", p:"SonyLIV", u:"https://www.sonyliv.com/movies/kalamkaval-1590014678", story:"A routine police inquiry in a quiet Kerala village slowly turns into the hunt for a serial killer." },
+  { t:"Sirai", img:"sirai", lang:"Tamil", g:"Crime drama", mood:"thriller", p:"ZEE5", u:"https://www.zee5.com/global/movies/details/sirai/0-0-1z5895270", story:"A constable escorting a prisoner starts talking to him, and the conversation uncovers secrets and power games no one expected." },
+  { t:"Balan: The Boy", img:"balan-the-boy", lang:"Malayalam", g:"Psychological mystery", mood:"thriller", p:"ZEE5", u:"https://www.zee5.com/movies/details/balan-the-boy/0-0-1z51005980", story:"A boy and his mother keep moving from town to town, changing their names and stories, until he starts asking why." },
+  { t:"With Love", img:"with-love", lang:"Tamil", g:"Romantic comedy", mood:"romance", p:"Netflix", u:"https://www.netflix.com/title/82629230", story:"A warm, nostalgic rom-com about a love that was never said out loud, and what happens when it finally is." },
+  { t:"Youth", img:"youth", lang:"Tamil", g:"Coming-of-age romance", mood:"romance", p:"Netflix", u:"https://www.netflix.com/title/82723855", story:"School crushes, best friends and first love in 2014 Chennai, told with a lot of heart and humour." },
+  { t:"Couple Friendly", img:"couple-friendly", lang:"Telugu", g:"Urban romance", mood:"romance", p:"Prime Video", u:"https://www.primevideo.com/detail/0PZ8BT07CJIHUYCKBJ4HAJ8FL1", story:"Two strangers move to Chennai chasing their dreams. A practical deal between them slowly turns into real love." },
+  { t:"Bhartha Mahasayulaku Wignyapthi", img:"bhartha-mahasayulaku-wignyapthi", lang:"Telugu", g:"Romantic family comedy", mood:"romance", p:"ZEE5", u:"https://www.zee5.com/global/movies/details/bhartha-mahasayulaku-wignyapthi/0-0-1z5916299", story:"Ram goes to Spain on business and falls for Manasa, while hiding one big secret: he is already married." }
+];

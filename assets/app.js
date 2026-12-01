@@ -27,6 +27,39 @@
       requestAnimationFrame(tick)})();
   }
 
+
+  /* best movies spotlight */
+  var B=window.MG_BEST||[], spot=document.getElementById('spot'), rail=document.getElementById('rail');
+  function poster(m,big){
+    return '<div class="poster" data-mood="'+esc(m.mood)+'"><div class="gen"><small>MovieGuide pick</small><b>'+esc(m.t)+'</b><span>'+esc(m.lang)+' · '+esc(m.g)+'</span></div>'+
+      '<img alt="'+esc(m.t)+' poster" loading="'+(big?'eager':'lazy')+'" src="assets/posters/'+esc(m.img)+'.jpg" onload="this.parentNode.classList.add(\'has-img\')" onerror="this.remove()"></div>';
+  }
+  if(spot&&rail&&B.length){
+    var cur=0,timer=null,sec=document.getElementById('best'),bg=document.getElementById('bestBg'),bar;
+    rail.innerHTML=B.map(function(m,i){return '<button type="button" class="rcard" role="listitem" data-i="'+i+'">'+poster(m)+'<span class="cap">'+esc(m.t)+'</span><span class="sub">'+esc(m.lang)+' · '+esc(m.p)+'</span></button>'}).join('');
+    function show(i,user){
+      cur=(i+B.length)%B.length;var m=B[cur];
+      sec.setAttribute('data-mood',m.mood);
+      spot.innerHTML='<div class="swap">'+poster(m,true)+'</div><div class="info swap"><div class="slate"><span class="pf-badge" data-p="'+esc(m.p)+'">'+esc(m.p)+'</span><span>'+esc(m.lang)+'</span><span>'+esc(m.g)+'</span></div>'+
+        '<h3>'+esc(m.t)+'</h3><p class="story">'+esc(m.story)+'</p><div class="acts"><a class="btn btn-amber" target="_blank" rel="noopener" href="'+esc(m.u)+'">▶ Watch now</a><span style="color:var(--faint);font-family:var(--mono);font-size:12px;letter-spacing:.1em">'+(cur+1)+' / '+B.length+'</span></div>'+
+        '<div class="progress"><i></i></div></div>';
+      var im=new Image();im.onload=function(){bg.classList.remove('fallback');bg.style.backgroundImage='url(assets/posters/'+m.img+'.jpg)'};im.onerror=function(){bg.style.backgroundImage='';bg.classList.add('fallback')};im.src='assets/posters/'+m.img+'.jpg';
+      rail.querySelectorAll('.rcard').forEach(function(c,k){c.setAttribute('aria-current',k===cur?'true':'false')});
+      var active=rail.children[cur];if(user&&active)rail.scrollTo({left:active.offsetLeft-rail.offsetLeft,behavior:reduce?'auto':'smooth'});
+      bar=spot.querySelector('.progress i');
+      clearTimeout(timer);
+      if(!reduce&&!paused){requestAnimationFrame(function(){bar.classList.add('run')});timer=setTimeout(function(){show(cur+1)},7000)}
+    }
+    var paused=false;
+    sec.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){paused=true;clearTimeout(timer);if(bar)bar.classList.remove('run')}});
+    sec.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'){paused=false;show(cur)}});
+    rail.addEventListener('click',function(e){var c=e.target.closest('.rcard');if(c)show(+c.getAttribute('data-i'),true)});
+    document.getElementById('prev').addEventListener('click',function(){show(cur-1,true)});
+    document.getElementById('next').addEventListener('click',function(){show(cur+1,true)});
+    document.addEventListener('keydown',function(e){if(e.target.closest&&e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')show(cur+1,true);if(e.key==='ArrowLeft')show(cur-1,true)});
+    show(0);
+  }
+
   /* home: list cards */
   var grid=document.getElementById('listCards');
   if(grid){
@@ -36,7 +69,7 @@
       return '<a class="lcard rv" data-mood="'+esc(l.mood)+'" href="'+esc(l.id)+'.html">'+
         '<div class="art"></div><div class="glow"></div><div class="big">'+l.movies.length+'</div>'+
         '<div class="sprockets top">'+spro+'</div><div class="sprockets bot">'+spro+'</div>'+
-        '<div class="in"><div class="slate"><span class="hot">'+esc(l.year)+'</span><span>'+l.movies.length+' movies</span><span>Telugu audio</span><span>Comment “'+esc(l.keyword)+'”</span></div>'+
+        '<div class="in"><div class="slate"><span class="hot">'+esc(l.year)+'</span><span>'+l.movies.length+' movies</span><span>Comment “'+esc(l.keyword)+'”</span></div>'+
         '<h3>'+esc(parts.join(' '))+'<em>'+esc(last)+'</em></h3><p>'+esc(l.blurb)+'</p>'+
         '<div class="go"><span>Open the list</span><span class="arrow">→</span></div></div></a>';
     }).join('');
