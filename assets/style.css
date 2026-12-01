@@ -223,3 +223,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .hero h1 .gold{background:linear-gradient(180deg,#fff6d6 0%,#ffd76a 45%,#e9a400 100%);-webkit-background-clip:text;background-clip:text}
 .watch:hover{background:var(--amber)}
 .lcard .slate .hot,.lcard .go .arrow{color:#141005}
+
+/* smooth, no pixel grain */
+#grain{display:none}
+.poster .gen::after{display:none}

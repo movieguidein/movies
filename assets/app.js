@@ -5,7 +5,7 @@
 
   /* film grain */
   var g=document.getElementById('grain');
-  if(g && !reduce){
+  if(false){
     var gc=g.getContext('2d'),W=180,H=180;g.width=W;g.height=H;
     var frames=[];for(var f=0;f<6;f++){var im=gc.createImageData(W,H);for(var i=0;i<im.data.length;i+=4){var v=Math.random()*255|0;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=255}frames.push(im)}
     g.style.width='100%';g.style.height='100%';g.style.imageRendering='pixelated';
