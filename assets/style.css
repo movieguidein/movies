@@ -231,3 +231,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 .nav nav a.btn-movies:hover{background:rgba(255,200,61,.22);color:#fff}
 #best{scroll-margin-top:70px}
 @media(max-width:640px){.nav nav a.btn-movies{padding:9px 12px}}
+.hero{padding-top:clamp(24px,3.5vw,48px)}
+.nav nav a.btn.btn-movies{color:var(--paper);background:rgba(255,200,61,.14);border:1px solid rgba(255,200,61,.55)}
+.nav nav a.btn.btn-movies:hover{background:rgba(255,200,61,.26);color:#fff}
