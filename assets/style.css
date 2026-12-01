@@ -227,3 +227,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 /* smooth, no pixel grain */
 #grain{display:none}
 .poster .gen::after{display:none}
+.nav nav a.btn-movies{padding:10px 16px;font-size:14px;color:var(--paper);background:rgba(255,200,61,.12);border:1px solid rgba(255,200,61,.45)}
+.nav nav a.btn-movies:hover{background:rgba(255,200,61,.22);color:#fff}
+#best{scroll-margin-top:70px}
+@media(max-width:640px){.nav nav a.btn-movies{padding:9px 12px}}
