@@ -1,6 +1,27 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "horror",
+    title: "10 Best Horror Movies",
+    year: "2026",
+    keyword: "HORROR",
+    mood: "thriller",
+    tagline: "Raathri okkare unnappudu assalu chudakandi.",
+    blurb: "2026 horror from Hollywood to Telugu. Every one of them streams in India with Telugu audio.",
+    movies: [
+      { t: "28 Years Later: The Bone Temple", lang: "English", g: "Zombie horror", p: "Netflix", u: "https://www.netflix.com/in/title/82622299" },
+      { t: "Raakaasa", lang: "Telugu", g: "Fantasy horror comedy", p: "Netflix", u: "https://www.netflix.com/in/title/82180278" },
+      { t: "Amaravathiki Aahvanam", lang: "Telugu", g: "Supernatural horror", p: "Aha", u: "https://www.aha.video/", note: "Search the title in the app" },
+      { t: "Immortal", lang: "Tamil", g: "Romance turns vampire horror", p: "SonyLIV", u: "https://www.sonyliv.com/", note: "Search “Immortal” in the app" },
+      { t: "Korean Kanakaraju", lang: "Telugu", g: "Possession horror comedy", p: "Netflix", u: "https://www.netflix.com/in/", note: "Search the title in the app" },
+      { t: "Honey", lang: "Telugu", g: "Psychological horror", p: "Sun NXT", u: "https://www.sunnxt.com/", note: "Search “Honey” in the app" },
+      { t: "Lee Cronin's The Mummy", lang: "English", g: "Possession horror", p: "JioHotstar", u: "https://www.hotstar.com/in", note: "Search “The Mummy” in the app" },
+      { t: "Agadha", lang: "Telugu", g: "Supernatural mystery", p: "ZEE5", u: "https://www.zee5.com/", note: "Search “Agadha” in the app" },
+      { t: "#Cult", lang: "Telugu", g: "Masked-killer slasher", p: "Prime Video", u: "https://www.primevideo.com/", note: "Search “Cult” in the app" },
+      { t: "Drones", lang: "Tamil", g: "Witch horror comedy", p: "Prime Video", u: "https://www.primevideo.com/", note: "Search “Drones” in the app" }
+    ]
+  },
+  {
     id: "ott",
     title: "5 New OTT Movies",
     year: "Dec 4",
