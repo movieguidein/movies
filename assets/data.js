@@ -1,6 +1,22 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "ott",
+    title: "5 New OTT Movies",
+    year: "Dec 4",
+    keyword: "MOVIES",
+    mood: "thriller",
+    tagline: "Friday, Dec 4 – kotha OTT releases.",
+    blurb: "Spy action, a village childhood story, a bold family drama, a love story and one big star film. All streaming from Friday, Dec 4.",
+    movies: [
+      { t: "Scene", lang: "Tamil (also in Telugu, Hindi, Kannada, Malayalam)", g: "Suriya action entertainer", p: "Netflix", u: "https://www.netflix.com/in/", note: "Search “Scene” in the app" },
+      { t: "Itllu Arjuna", lang: "Telugu", g: "Romantic love story", p: "Prime Video", u: "https://www.primevideo.com/", note: "Search “Itllu Arjuna” in the app" },
+      { t: "Srimathi", lang: "Telugu", g: "Family drama", p: "ZEE5", u: "https://www.zee5.com/movies/details/srimathi/0-0-1z51111478" },
+      { t: "Summer Holidays", lang: "Telugu", g: "Village childhood drama", p: "SonyLIV", u: "https://www.sonyliv.com/trailer/summer-holidays-1090557259" },
+      { t: "Secret Soldier", lang: "Telugu", g: "Spy action thriller", p: "Sun NXT", u: "https://www.sunnxt.com/telugu-movie-secret-soldier-2026/detail/285637" }
+    ]
+  },
+  {
     id: "thrillers",
     title: "10 Best Thrillers",
     year: "2026",
