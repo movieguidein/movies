@@ -1,6 +1,24 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "ott7",
+    title: "7 New on OTT",
+    year: "This Weekend",
+    keyword: "MOVIES",
+    mood: "thriller",
+    tagline: "Ee weekend em chudali? OTT lo okesari 7 kothavi.",
+    blurb: "A spy actioner, a crime thriller, a village drama, India's favourite comedy series, a psychological thriller, a star cop comedy and a powerful devotional fantasy.",
+    movies: [
+      { t: "Mookuthi Amman 2", lang: "Tamil (also in Telugu)", g: "Devotional fantasy", p: "JioHotstar", u: "https://www.hotstar.com/in", note: "Search “Mookuthi Amman 2” in the app" },
+      { t: "Scene", lang: "Tamil (also in Telugu)", g: "Cop comedy", p: "Netflix", u: "https://www.netflix.com/in/", note: "Search “Scene” in the app" },
+      { t: "Dalimb", lang: "Hindi", g: "Psychological thriller", p: "ZEE5", u: "https://www.zee5.com/", note: "Search “Dalimb” in the app" },
+      { t: "Panchayat Season 5", lang: "Hindi", g: "Comedy series", p: "Prime Video", u: "https://www.primevideo.com/", note: "Search “Panchayat” in the app" },
+      { t: "Summer Holidays", lang: "Telugu", g: "Village childhood drama", p: "SonyLIV", u: "https://www.sonyliv.com/trailer/summer-holidays-1090557259" },
+      { t: "Black Gold", lang: "Tamil", g: "Crime thriller", p: "Sun NXT", u: "https://www.sunnxt.com/", note: "Search “Black Gold” in the app" },
+      { t: "Secret Soldier", lang: "Telugu", g: "Spy action", p: "Sun NXT", u: "https://www.sunnxt.com/telugu-movie-secret-soldier-2026/detail/285637" }
+    ]
+  },
+  {
     id: "horror",
     title: "10 Best Horror Movies",
     year: "2026",
