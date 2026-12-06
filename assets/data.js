@@ -1,6 +1,19 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "eko",
+    title: "Night Watch: Eko",
+    h1: "Night <em>Watch</em><br><span class=\"yr\">Eko</span>",
+    year: "Tonight",
+    keyword: "BEST",
+    mood: "thriller",
+    tagline: "Ontariga unnappudu assalu modalupettakandi.",
+    blurb: "A house in the misty hills, guard dogs all around, and a dog breeder who vanishes. Slow burn mystery with a twist you won't guess. Telugu audio available.",
+    movies: [
+      { t: "Eko", lang: "Malayalam (Telugu audio available)", g: "Mystery thriller", p: "Netflix", u: "https://www.netflix.com/title/82673540" }
+    ]
+  },
+  {
     id: "ott7",
     title: "7 New on OTT",
     year: "This Weekend",

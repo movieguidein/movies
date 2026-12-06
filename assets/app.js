@@ -84,7 +84,7 @@
     if(l){
       document.body.setAttribute('data-mood',l.mood);
       var parts=l.title.split(' '),last=parts.pop();
-      document.getElementById('lt').innerHTML=esc(parts.join(' '))+' <em>'+esc(last)+'</em><br>of <span class="yr">'+esc(l.year)+'</span>';
+      document.getElementById('lt').innerHTML=l.h1?l.h1:(esc(parts.join(' '))+' <em>'+esc(last)+'</em><br>of <span class="yr">'+esc(l.year)+'</span>');
       document.getElementById('ltag').textContent=l.tagline+' '+l.blurb;
       var plats=[];l.movies.forEach(function(m){if(plats.indexOf(m.p)<0)plats.push(m.p)});
       var tools=document.getElementById('chips');
