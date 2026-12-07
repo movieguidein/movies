@@ -1,6 +1,23 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "malayalam",
+    title: "5 Best Malayalam Horror Movies",
+    h1: "5 Best <em>Malayalam</em><br>Horror &amp; Mystery",
+    year: "Must Watch",
+    keyword: "MALAYALAM",
+    mood: "thriller",
+    tagline: "Bhayapettadamlo Malayalam cinema nijanga master.",
+    blurb: "Horror romance, a haunted home, a forest that won't let you leave, a folk-horror masterpiece and a mind-bending mystery.",
+    movies: [
+      { t: "Sambhavam Adhyayam Onnu", lang: "Malayalam (Telugu audio)", g: "Mystery thriller", p: "JioHotstar", u: "https://www.hotstar.com/in", note: "Search the title in the app" },
+      { t: "Bramayugam", lang: "Malayalam (Telugu audio)", g: "Folk horror", p: "SonyLIV", u: "https://www.sonyliv.com/movies/bramayugam-telugu-1000268814" },
+      { t: "Churuli", lang: "Malayalam (Telugu audio)", g: "Mind-bending mystery", p: "SonyLIV", u: "https://www.sonyliv.com/", note: "Search “Churuli” in the app" },
+      { t: "Bhoothakaalam", lang: "Malayalam", g: "Psychological horror", p: "SonyLIV", u: "https://www.sonyliv.com/", note: "Search “Bhoothakaalam” in the app" },
+      { t: "Phoenix", lang: "Malayalam", g: "Horror romance", p: "Prime Video", u: "https://www.primevideo.com/", note: "Search “Phoenix Malayalam” in the app" }
+    ]
+  },
+  {
     id: "eko",
     title: "Night Watch: Eko",
     h1: "Night <em>Watch</em><br><span class=\"yr\">Eko</span>",
