@@ -1,6 +1,19 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "superboys",
+    title: "True Story: Superboys of Malegaon",
+    h1: "True <em>Story</em><br><span class=\"yr\">Superboys of Malegaon</span>",
+    year: "Must Watch",
+    keyword: "DREAM",
+    mood: "thriller",
+    tagline: "No money, no studio, no actors. Just a dream.",
+    blurb: "A video-parlour owner in a small town makes his own films with his friends, a cycle for a camera trolley and the whole town lining up to watch. Then one friend dreams of becoming Superman. A true story with a climax that stays with you. IMDb 7.7.",
+    movies: [
+      { t: "Superboys of Malegaon", lang: "Hindi", g: "True story drama", p: "Prime Video", u: "https://www.primevideo.com/dp/0RCLU2RM4L7QVD065MV76XKXEF" }
+    ]
+  },
+  {
     id: "arjundas",
     title: "Arjun Das Movies Trending on OTT",
     h1: "Arjun Das<br><em>Trending</em> on OTT",
