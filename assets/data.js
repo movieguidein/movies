@@ -1,6 +1,21 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "arjundas",
+    title: "Arjun Das Movies Trending on OTT",
+    h1: "Arjun Das<br><em>Trending</em> on OTT",
+    year: "In Telugu",
+    keyword: "VOICE",
+    mood: "thriller",
+    tagline: "Oka fresh rom-com, oka romantic musical, oka mystery thriller.",
+    blurb: "Arjun Das as the hero: a modern love series, a feel-good musical romance and a suspense thriller about an unknown man and a police investigation.",
+    movies: [
+      { t: "#Love", lang: "Tamil series", g: "Rom-com web series", p: "Netflix", u: "https://www.netflix.com/search?q=Love%20Arjun%20Das", note: "Search \u201c#Love\u201d in Netflix and pick Telugu audio" },
+      { t: "Once More", lang: "Tamil", g: "Romantic musical", p: "OTT", u: "https://www.justwatch.com/in/search?q=Once%20More", note: "Tap to see where it is streaming now" },
+      { t: "John Doe", lang: "Tamil (Telugu audio)", g: "Suspense thriller", p: "Netflix", u: "https://www.netflix.com/search?q=John%20Doe", note: "Streaming from December 11" }
+    ]
+  },
+  {
     id: "malayalam",
     title: "5 Best Malayalam Horror Movies",
     h1: "5 Best <em>Malayalam</em><br>Horror &amp; Mystery",
