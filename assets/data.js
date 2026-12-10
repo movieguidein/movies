@@ -1,6 +1,22 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "ottweekend",
+    title: "4 New OTT Movies This Weekend",
+    h1: "4 New <em>OTT</em> Movies<br><span class=\"yr\">This Weekend</span>",
+    year: "All in Telugu",
+    keyword: "OTT",
+    mood: "thriller",
+    tagline: "Ee weekend intlone unte, ee nalugu note cheskondi.",
+    blurb: "A crime comedy heist gone wrong, a love story with a mute hero, a Malayalam mystery horror and a suspense thriller about an unknown man.",
+    movies: [
+      { t: "John Doe", lang: "Tamil (Telugu audio)", g: "Suspense thriller", p: "Netflix", u: "https://www.netflix.com/search?q=John%20Doe", note: "#1 · Streaming from December 11" },
+      { t: "Bouma", lang: "Malayalam (Telugu audio)", g: "Mystery horror", p: "Netflix", u: "https://www.netflix.com/search?q=Bouma", note: "#2" },
+      { t: "Itllu Arjuna", lang: "Telugu", g: "Love story", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Itllu%20Arjuna", note: "#3 · Streaming from December 11" },
+      { t: "Donga Naa Koduku", lang: "Telugu", g: "Crime comedy", p: "Netflix", u: "https://www.netflix.com/search?q=Donga%20Naa%20Koduku", note: "#4 · Streaming from December 11" }
+    ]
+  },
+  {
     id: "superboys",
     title: "True Story: Superboys of Malegaon",
     h1: "True <em>Story</em><br><span class=\"yr\">Superboys of Malegaon</span>",
