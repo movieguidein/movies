@@ -1,6 +1,19 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "twist",
+    title: "Mystery Thriller: Kishkindha Kaandam",
+    h1: "The <em>Twist</em><br><span class=\"yr\">Kishkindha Kaandam</span>",
+    year: "Must Watch",
+    keyword: "TWIST",
+    mood: "thriller",
+    tagline: "Oka gun maayam. Oka pillavadu ellakritham thappipoyadu.",
+    blurb: "A gun goes missing days after a wedding, police arrive before the elections, an old father writes everything down because he forgets, and a child went missing years ago. You think it's a gun story. The last 20 minutes say otherwise. Telugu audio available.",
+    movies: [
+      { t: "Kishkindha Kaandam", lang: "Malayalam (Telugu audio)", g: "Mystery thriller", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Kishkindha%20Kaandam", note: "Pick Telugu in audio settings" }
+    ]
+  },
+  {
     id: "ottweekend",
     title: "4 New OTT Movies This Weekend",
     h1: "4 New <em>OTT</em> Movies<br><span class=\"yr\">This Weekend</span>",
