@@ -1,6 +1,26 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "list",
+    title: "Best 15 OTT Movies – All in Telugu",
+    h1: "Best 15 <em>OTT</em> Movies<br><span class=\"yr\">Part 1 · 15 to 8</span>",
+    year: "All in Telugu",
+    keyword: "LIST",
+    mood: "thriller",
+    tagline: "OTT lo choodalsina best 15 movies. Part 1 ikkada, Top 7 Part 2 lo.",
+    blurb: "A drunk son-in-law at a wedding, a chase for an old pocket watch, a body missing from police custody, a hand that wants revenge, a vampire love story and more. Every one is available in Telugu.",
+    movies: [
+      { t: "Crazy Kalyanam", lang: "Telugu", g: "Family comedy", p: "Aha", u: "https://www.aha.video/search?q=Crazy%20Kalyanam", note: "#15 · Kuthuri pelli madhyalo oka tagubothu alludu" },
+      { t: "Baa Baa Black Sheep", lang: "Telugu", g: "Crime comedy", p: "Prime Video", u: "https://www.primevideo.com/search/ref=atv_nb_sug?phrase=Baa%20Baa%20Black%20Sheep", note: "#14 · Oka paata pocket watch kosam okka roju chase" },
+      { t: "SI Yugandhar", lang: "Telugu", g: "Crime thriller", p: "Netflix", u: "https://www.netflix.com/search?q=Yugandhar", note: "#13 · Custody nunchi maayamaina shavam" },
+      { t: "Aadarsha Kutumbam House No: 47", lang: "Telugu", g: "Family comedy", p: "Netflix", u: "https://www.netflix.com/search?q=Aadarsha%20Kutumbam", note: "#12 · Paiki perfect family, lopala appule appulu" },
+      { t: "I'm Game", lang: "Malayalam (Telugu audio)", g: "Fantasy revenge thriller", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=I'm%20Game", note: "#11 · Pick Telugu in audio settings" },
+      { t: "Immortal", lang: "Tamil (Telugu audio)", g: "Vampire love horror", p: "SonyLIV", u: "https://www.sonyliv.com/search?searchTerm=Immortal", note: "#10 · Pick Telugu in audio settings" },
+      { t: "Ranabaali", lang: "Telugu", g: "Period action drama", p: "Netflix", u: "https://www.netflix.com/search?q=Ranabaali", note: "#9 · Karuvu kaalamlo British meeda tirugabade yodhudu" },
+      { t: "Anbil Avan", lang: "Tamil (Telugu audio)", g: "Romantic survival thriller", p: "SonyLIV", u: "https://www.sonyliv.com/search?searchTerm=Anbil%20Avan", note: "#8 · Pick Telugu in audio settings" }
+    ]
+  },
+  {
     id: "twist",
     title: "Mystery Thriller: Kishkindha Kaandam",
     h1: "The <em>Twist</em><br><span class=\"yr\">Kishkindha Kaandam</span>",
