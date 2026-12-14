@@ -41,7 +41,7 @@
       cur=(i+B.length)%B.length;var m=B[cur];
       sec.setAttribute('data-mood',m.mood);
       spot.innerHTML='<div class="swap">'+poster(m,true)+'</div><div class="info swap"><div class="slate"><span class="pf-badge" data-p="'+esc(m.p)+'">'+esc(m.p)+'</span><span>'+esc(m.lang)+'</span><span>'+esc(m.g)+'</span></div>'+
-        '<h3>'+esc(m.t)+'</h3><p class="story">'+esc(m.story)+'</p><div class="acts"><a class="btn btn-amber" target="_blank" rel="noopener" href="'+esc(m.u)+'">▶ Watch now</a><span style="color:var(--faint);font-family:var(--mono);font-size:12px;letter-spacing:.1em">'+(cur+1)+' / '+B.length+'</span></div>'+
+        '<h3>'+esc(m.t)+'</h3><p class="story">'+esc(m.story)+'</p><div class="acts"><a class="btn btn-amber" target="_blank" rel="noopener"'+' data-goatcounter-click="watch: '+esc(m.t)+' ('+esc(m.p)+')" data-goatcounter-title="'+esc(document.body.getAttribute('data-list')||'home')+'"'+' href="'+esc(m.u)+'">▶ Watch now</a><span style="color:var(--faint);font-family:var(--mono);font-size:12px;letter-spacing:.1em">'+(cur+1)+' / '+B.length+'</span></div>'+
         '<div class="progress"><i></i></div></div>';
       var im=new Image();im.onload=function(){bg.classList.remove('fallback');bg.style.backgroundImage='url(assets/posters/'+m.img+'.jpg)'};im.onerror=function(){bg.style.backgroundImage='';bg.classList.add('fallback')};im.src='assets/posters/'+m.img+'.jpg';
       rail.querySelectorAll('.rcard').forEach(function(c,k){c.setAttribute('aria-current',k===cur?'true':'false')});
@@ -92,7 +92,7 @@
       var ol=document.getElementById('rank');
       ol.innerHTML=l.movies.map(function(m,i){
         return '<li class="row rv" data-p="'+esc(m.p)+'"><span class="n">'+(i+1)+'</span><div class="t"><h3>'+esc(m.t)+'</h3><div class="meta"><span>'+esc(m.lang)+'</span><span>'+esc(m.g)+'</span><span class="pf">'+esc(m.p)+'</span></div>'+(m.note?'<span class="note">'+esc(m.note)+'</span>':'')+'</div>'+
-        '<a class="watch" target="_blank" rel="noopener" href="'+esc(m.u)+'">Watch ▶</a></li>';
+        '<a class="watch" target="_blank" rel="noopener"'+' data-goatcounter-click="watch: '+esc(m.t)+' ('+esc(m.p)+')" data-goatcounter-title="'+esc(document.body.getAttribute('data-list')||'home')+'"'+' href="'+esc(m.u)+'">Watch ▶</a></li>';
       }).join('');
       tools.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;
         tools.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b?'true':'false')});
