@@ -1,6 +1,24 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "flop",
+    title: "2026 Flop to Hit – 6 Movies",
+    h1: "2026 <em>Flop</em> to Hit<br><span class=\"yr\">6 Movies · All in Telugu</span>",
+    year: "Theatre lo flop, OTT lo hit",
+    keyword: "FLOP",
+    mood: "thriller",
+    tagline: "Theatre lo evvaru pattinchukoledu. OTT lo record views.",
+    blurb: "Six 2026 Telugu films that struggled at the box office but found a huge audience on OTT, from a 17.5 million view horror comedy to a film that earned under 1 crore in theatres.",
+    movies: [
+      { t: "The Raja Saab", lang: "Telugu", g: "Horror comedy", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=The%20Raja%20Saab", note: "#1 · Theatre lo disaster, OTT lo 17.5M views" },
+      { t: "Ugly Story", lang: "Telugu", g: "Drama", p: "Aha", u: "https://www.aha.video/search?q=Ugly%20Story", note: "#2 · Theatre lo 1 cr kuda raledu, OTT lo 8.1M views" },
+      { t: "Aadarsha Kutumbam House No: 47", lang: "Telugu", g: "Family comedy", p: "Netflix", u: "https://www.netflix.com/search?q=Aadarsha%20Kutumbam", note: "#3 · Netflix lo 10 rojullo 5.7M views" },
+      { t: "Ranabaali", lang: "Telugu", g: "Period action drama", p: "Netflix", u: "https://www.netflix.com/search?q=Ranabaali", note: "#4 · Netflix lo 2 weeks lo 5.1M views" },
+      { t: "Dacoit", lang: "Telugu", g: "Action thriller", p: "Prime Video", u: "https://www.primevideo.com/search/ref=atv_nb_sug?phrase=Dacoit", note: "#5 · Prime Video India lo #1" },
+      { t: "S Saraswathi", lang: "Telugu", g: "Drama", p: "Prime Video", u: "https://www.primevideo.com/search/ref=atv_nb_sug?phrase=Saraswathi", note: "#6 · Prime lo #2 trending" }
+    ]
+  },
+  {
     id: "list",
     title: "Best 15 OTT Movies – All in Telugu",
     h1: "Best 15 <em>OTT</em> Movies<br><span class=\"yr\">All in Telugu · 1 to 15</span>",
