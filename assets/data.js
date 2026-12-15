@@ -1,6 +1,23 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "doomsday",
+    title: "Before Doomsday – 5 Scenes to Watch",
+    h1: "Before <em>Doomsday</em><br><span class=\"yr\">5 Scenes · No full movies needed</span>",
+    year: "Avengers: Doomsday · Dec 17 in theatres",
+    keyword: "DOOMSDAY",
+    mood: "thriller",
+    tagline: "Full movies avasaram ledu. Ee 5 scenes choosi theatre ki vellandi.",
+    blurb: "Avengers: Doomsday releases in Indian theatres on December 17 in English, Hindi, Tamil and Telugu. These five scenes set it up: what an incursion is, where Loki left the timelines, Doctor Doom's first appearance, a scene taken from Doomsday itself, and the new Endgame Encore scene. All five titles stream on JioHotstar.",
+    movies: [
+      { t: "Doctor Strange in the Multiverse of Madness", lang: "English (check Telugu in audio settings)", g: "Mid-credits scene", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Doctor%20Strange%20in%20the%20Multiverse%20of%20Madness", note: "#5 · Mid-credits: an incursion = two universes colliding and destroying each other" },
+      { t: "Loki Season 2", lang: "English (Telugu audio)", g: "Episode 6 ending", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Loki", note: "#4 · Episode 6 ending: Loki takes the throne to hold all the timelines. Loki is in the Doomsday cast" },
+      { t: "The Fantastic Four: First Steps", lang: "English (Telugu audio)", g: "Mid-credits scene", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Fantastic%20Four%20First%20Steps", note: "#3 · Mid-credits: Doctor Doom, mask in hand, near baby Franklin. Doom is the Doomsday villain" },
+      { t: "Thunderbolts*", lang: "English (Telugu audio)", g: "After-credits scene", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Thunderbolts", note: "#2 · After the credits: the Fantastic Four ship arrives on Earth. Confirmed footage from Doomsday" },
+      { t: "Avengers: Endgame Encore", lang: "English (Telugu audio)", g: "New added scenes", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Avengers%20Endgame%20Encore", note: "#1 · New scene: Loki interrupts Steve and Peggy's dance and warns Steve about the multiverse" }
+    ]
+  },
+  {
     id: "flop",
     title: "2026 Flop to Hit – 6 Movies",
     h1: "2026 <em>Flop</em> to Hit<br><span class=\"yr\">6 Movies · All in Telugu</span>",
