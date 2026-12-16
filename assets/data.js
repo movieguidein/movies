@@ -1,6 +1,28 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "ottweek",
+    title: "OTT Releases This Week – 10 Picks",
+    h1: "OTT Releases <em>This Week</em><br><span class=\"yr\">10 Picks · Dec 17–18</span>",
+    year: "Netflix · JioHotstar · Prime Video · ZEE5",
+    keyword: "MOVIES",
+    mood: "thriller",
+    tagline: "Ee vaaram OTT lo emi vastundo chuseyandi. Number 1 naa favourite.",
+    blurb: "Ten new movies and series on OTT this week, counted down from 10 to 1. Release dates can shift by region; if a title isn't showing yet, check the app again on Dec 17–18.",
+    movies: [
+      { t: "Aakasamlo Oka Tara", lang: "Telugu", g: "Drama", p: "Netflix", u: "https://www.netflix.com/search?q=Aakasamlo%20Oka%20Tara", note: "#1 · My favourite. A girl and her dream" },
+      { t: "ENE Repeat", lang: "Telugu", g: "Comedy", p: "Netflix", u: "https://www.netflix.com/search?q=ENE%20Repeat", note: "#2 · The four friends are back" },
+      { t: "Ramayana: Part One (Extended Cut)", lang: "Telugu", g: "Mythological epic", p: "JioHotstar (rent)", u: "https://www.hotstar.com/in/explore?search_query=Ramayana", note: "#3 · Extended cut, available to rent" },
+      { t: "O.M: Operation Mole", lang: "Check audio options in app", g: "Smuggling thriller", p: "Netflix", u: "https://www.netflix.com/search?q=Operation%20Mole", note: "#4 · Smuggling thriller" },
+      { t: "Megaverse", lang: "Check audio options in app", g: "Talk show", p: "Netflix", u: "https://www.netflix.com/search?q=Megaverse", note: "#5 · Megastar talk show, new episodes weekly" },
+      { t: "Melcow Pondicherry", lang: "Telugu audio", g: "Comedy thriller", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Melcow%20Pondicherry", note: "#6 · Comedy thriller" },
+      { t: "Tantara Part 2", lang: "Korean (check Telugu in audio settings)", g: "K-drama series", p: "Netflix", u: "https://www.netflix.com/search?q=Tantara", note: "#7 · Episodes 9–15" },
+      { t: "Chor Nikal Ke Bhaga 2", lang: "Hindi", g: "Heist thriller", p: "Netflix", u: "https://www.netflix.com/search?q=Chor%20Nikal%20Ke%20Bhaga", note: "#8 · Cruise ship heist" },
+      { t: "Call Me Bae Season 2", lang: "Hindi", g: "Series", p: "Prime Video", u: "https://www.primevideo.com/search/ref=atv_nb_sug?phrase=Call%20Me%20Bae", note: "#9 · 8 episodes" },
+      { t: "Sathyavan Savithiri", lang: "Tamil", g: "Courtroom drama", p: "ZEE5", u: "https://www.zee5.com/", note: "#10 · Courtroom drama" }
+    ]
+  },
+  {
     id: "doomsday",
     title: "Before Doomsday – 5 Scenes to Watch",
     h1: "Before <em>Doomsday</em><br><span class=\"yr\">5 Scenes · No full movies needed</span>",
