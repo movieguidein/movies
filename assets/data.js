@@ -1,6 +1,28 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "comedy2026",
+    title: "2026 Best Comedy Movies – 10 Picks in Telugu",
+    h1: "2026 Best <em>Comedy</em> Movies<br><span class=\"yr\">10 Picks · All in Telugu</span>",
+    year: "Netflix · Prime Video · JioHotstar · ZEE5 · Aha",
+    keyword: "MOVIES",
+    mood: "romance",
+    tagline: "Okkoti chustunte navvi navvi kadupu noppi vastundi.",
+    blurb: "The ten funniest movies of 2026 that you can watch in Telugu right now: Telugu originals plus Tamil and Malayalam hits with Telugu audio. Counted down from 10 to 1.",
+    movies: [
+      { t: "Anaganaga Oka Raju", lang: "Telugu", g: "Comedy", p: "Netflix", u: "https://www.netflix.com/search?q=Anaganaga%20Oka%20Raju", note: "#1 · My favourite. Non-stop one-liners" },
+      { t: "Mana Shankara Vara Prasad Garu", lang: "Telugu", g: "Family action-comedy", p: "ZEE5", u: "https://www.zee5.com/movies/details/mana-shankara-vara-prasad-garu/0-0-1z5904059", note: "#2 · Full family fun" },
+      { t: "Nari Nari Naduma Murari", lang: "Telugu", g: "Romantic comedy", p: "Prime Video", u: "https://www.primevideo.com/search/ref=atv_nb_sug?phrase=Nari%20Nari%20Naduma%20Murari", note: "#3 · One man stuck between two women" },
+      { t: "Vaazha 2", lang: "Malayalam (Telugu audio)", g: "Friends comedy", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Vaazha%202", note: "#4 · A friend gang's madness" },
+      { t: "Maa Inti Bangaaram", lang: "Telugu", g: "Action comedy", p: "JioHotstar", u: "https://www.hotstar.com/in/explore?search_query=Maa%20Inti%20Bangaaram", note: "#5 · A new bride with a secret" },
+      { t: "Aadarsha Kutumbam House No. 47", lang: "Telugu", g: "Family crime comedy", p: "Netflix", u: "https://www.netflix.com/search?q=Aadarsha%20Kutumbam", note: "#6 · The ideal family that isn't" },
+      { t: "Don't Trouble the Trouble", lang: "Telugu", g: "Fantasy comedy", p: "Netflix", u: "https://www.netflix.com/search?q=Don%27t%20Trouble%20the%20Trouble", note: "#7 · A fake magician meets a little girl" },
+      { t: "Modha Rathri", lang: "Tamil (Telugu audio)", g: "Village comedy", p: "Netflix", u: "https://www.netflix.com/search?q=Modha%20Rathri", note: "#8 · A wedding night gone wrong" },
+      { t: "Gatta Kusthi 2", lang: "Tamil (Telugu audio)", g: "Sports comedy", p: "Netflix", u: "https://www.netflix.com/search?q=Gatta%20Kusthi%202", note: "#9 · The wrestling couple is back" },
+      { t: "Crazy Kalyanam", lang: "Telugu", g: "Wedding comedy", p: "Aha", u: "https://www.aha.video/search?q=Crazy%20Kalyanam", note: "#10 · Wedding-day chaos" }
+    ]
+  },
+  {
     id: "ottweek",
     title: "OTT Releases This Week – 10 Picks",
     h1: "OTT Releases <em>This Week</em><br><span class=\"yr\">10 Picks · Dec 17–18</span>",
