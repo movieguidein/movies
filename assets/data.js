@@ -1,6 +1,23 @@
 /* MovieGuide lists. To add a list: copy one block, give it a new id, then create <id>.html (copy thrillers.html and change data-list). */
 window.MG_LISTS = [
   {
+    id: "ott5",
+    title: "5 Big OTT Movies This Week",
+    h1: "5 Big <em>OTT Movies</em><br><span class=\"yr\">This Week · Dec 17–18</span>",
+    year: "Netflix · JioHotstar",
+    keyword: "MOVIES",
+    mood: "thriller",
+    tagline: "Ee vaaram nenu OTT ki ankitham. 5 pedda movies.",
+    blurb: "The five big OTT releases from this week's reel, in the same order. Release dates can shift by region; if a title isn't showing yet, check the app again later.",
+    movies: [
+      { t: "O.M: Operation Mole", lang: "Check audio options in app", g: "Spy thriller", p: "Netflix", u: "https://www.netflix.com/search?q=Operation%20Mole", note: "#1 · Crossed ₹100 crore in 5 days in theatres" },
+      { t: "Aakasamlo Oka Tara", lang: "Telugu", g: "Drama", p: "Netflix", u: "https://www.netflix.com/search?q=Aakasamlo%20Oka%20Tara", note: "#2 · A husband fights for his wife's dream. ₹60 crore+ on word of mouth" },
+      { t: "Ramayana: Part One (Extended Cut)", lang: "Telugu", g: "Mythological epic", p: "JioHotstar (rent)", u: "https://www.hotstar.com/in/explore?search_query=Ramayana", note: "#3 · Record collections, now with extra scenes" },
+      { t: "ENE Repeat", lang: "Telugu", g: "Comedy", p: "Netflix", u: "https://www.netflix.com/search?q=ENE%20Repeat", note: "#4 · The four friends are back, this time on a Thailand trip" },
+      { t: "Megaverse", lang: "Check audio options in app", g: "Talk show", p: "Netflix", u: "https://www.netflix.com/search?q=Megaverse", note: "#5 · Megastar's first talk show, new episode every Friday" }
+    ]
+  },
+  {
     id: "comedy2026",
     title: "2026 Best Comedy Movies – 10 Picks in Telugu",
     h1: "2026 Best <em>Comedy</em> Movies<br><span class=\"yr\">10 Picks · All in Telugu</span>",
